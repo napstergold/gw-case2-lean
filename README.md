@@ -2,9 +2,9 @@
 
 This repository contains a complete Lean 4 / Mathlib formalization of the main theorem of
 
-> **B. Rubtsov**, *The Groeneboom–Wellner limit for nonseparated interval censoring under compact smooth designs*, preprint (2026). Zenodo, [doi:10.5281/zenodo.24858659](https://doi.org/10.5281/zenodo.24858659).
+> **B. Rubtsov**, *The Groeneboom–Wellner limit for nonseparated interval censoring under compact smooth designs*, preprint (2026). Zenodo, [doi:10.5281/zenodo.24858658](https://doi.org/10.5281/zenodo.24858658) (all versions; v1: [10.5281/zenodo.24858659](https://doi.org/10.5281/zenodo.24858659)).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24858659.svg)](https://doi.org/10.5281/zenodo.24858659)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24858658.svg)](https://doi.org/10.5281/zenodo.24858658)
 
 ## The theorem
 
