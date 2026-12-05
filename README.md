@@ -51,10 +51,23 @@ lake env lean Check.lean  # prints the axiom audit
 - `GW/LEANEXIST/Existence.lean`: existence of a measurable maximizer.
 - The other directories hold the components of the proof: Brownian motion and the Chernoff law, the switching relation, the annular likelihood scores, the anchor, the level-set peeling estimate, the fitting balls, the halving induction, and the argmax transfer.
 
+## R package `ic2lr`
+
+The directory [`ic2lr/`](ic2lr) contains the R package used in the paper. It fits the NPMLE for case-2 and mixed inspection schedules and computes pointwise profile likelihood-ratio confidence intervals for `F(t0)`, calibrated by the Banerjee–Wellner limit law. No density estimate is needed.
+
+```r
+# install.packages("remotes")
+remotes::install_github("napstergold/gw-case2-lean", subdir = "ic2lr")
+library(ic2lr)
+?ic2_ci
+```
+
+The package passes `R CMD check` with no errors, warnings or notes (R 4.5.3). It is released under the MIT license; the Lean development keeps the Apache 2.0 license below.
+
 ## AI assistance
 
 This formalization was produced with substantial assistance from generative AI tools (Anthropic Claude and OpenAI Codex). The author directed the work and takes responsibility for it. The Lean kernel checks every proof independently of how it was produced.
 
 ## License
 
-Apache License 2.0, the same license as Mathlib.
+Lean development: Apache License 2.0, the same license as Mathlib. R package `ic2lr`: MIT.

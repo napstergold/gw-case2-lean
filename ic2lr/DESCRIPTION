@@ -1,0 +1,21 @@
+Package: ic2lr
+Type: Package
+Title: Profile Likelihood for Interval-Censored Event Times
+Version: 0.1.0
+Authors@R: person("Bogdan", "Rubtsov", email = "bogdan.rubtsov@gmail.com",
+    role = c("aut", "cre"))
+Description: Fits the nonparametric maximum likelihood estimator for
+    case-two interval censoring and mixed inspection schedules. Computes
+    pointwise profile likelihood ratios for the event-time distribution
+    function and inverts them using the Banerjee-Wellner asymptotic law.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: stats, utils
+Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+SystemRequirements: C++17
+NeedsCompilation: yes
+Config/roxygen2/version: 8.1.0
+Config/roxygen2/markdown: TRUE
