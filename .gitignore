@@ -1,3 +1,5 @@
 .lake/
 *.olean
 build/
+.fresh-build/
+.DS_Store

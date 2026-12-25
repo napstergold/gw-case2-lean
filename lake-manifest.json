@@ -111,6 +111,6 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "lean_core",
+  "name": "gw_case2",
   "lakeDir": ".lake"
 }
